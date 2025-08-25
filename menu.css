@@ -1,0 +1,21 @@
+.menu {
+    background-image: linear-gradient(180deg, #00000082 0%, #000000 95%),
+        url(menu-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.menuhead {
+    color: #efa765;
+    font-family: "Roboto Slab", serif;
+
+}
+
+.navbar-brand {
+    font-family: "Roboto Slab", serif;
+}
+.head{
+    background-color:#111424;
+}

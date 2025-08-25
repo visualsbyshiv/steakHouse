@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="online.css">
+    <title>The Steak House</title>
+</head>
+
+<body >
+    <div class="container mt-5">
+        <div class="row  mt-5 ">
+            <div class="col-xl-6 col-12 ps-5 pt-5 pb-5  fw-bolder pe-5">
+                <form id="form" method="post">
+                <label for="name" class="fs-3">Enter Your Name:</label><br>
+                <input type="text" placeholder="Enter your Name" name="name" id="userName" class="w-100 ps-1" ><br>
+                <label for="address" class="fs-3">Enter Your Address:</label><br>
+                <input type="text" placeholder=" Address" name="address" id="userAddress" class="w-100  ps-1" ><br>
+                <label for="Smoking" class="fs-3">Smoking Steaks:</label><br>
+                <select id="smoking" class="w-100 py-1 ps-1">
+                    <option value="select">select</option>
+                    <option value="Pan Seared Steak" data-price="2500">Pan Seared Steak</option>
+                    <option value="Herb-Crusted Filet Mignon" data-price="2800">Herb-Crusted Filet Mignon</option>
+                    <option value="Classic French Steak au Poivre" data-price="4000">Classic French Steak au Poivre</option>
+                    <option value="Steak With Gorgonzola Sauce" data-price="5000">Steak With Gorgonzola Sauce</option>
+                </select><br>
+                <label for="classic" class="fs-3">Classic Desserts</label><br>
+                <select id="classic" class="w-100 py-1 ps-1">
+                    <option value="Select"> Select</option>
+                    <option value="Almond Torte" data-price="1500">Almond Torte</option>
+                    <option value="Apple Brie Tart"data-price="1000">Apple Brie Tart</option>
+                    <option value="Chocolate Soufflé" data-price="600">Chocolate Soufflé</option>
+                    <option value="Crème Caramel" data-price="2000">Crème Caramel</option>
+
+                </select><br>
+                <label for="chilled" class="fs-3">Chilled Mocktails</label><br>
+                <select id="chilled" class="w-100 py-1 ps-1">
+                    <option value="select">Select</option>
+                    <option value="Virgin Cucumber Gimlet" data-price="2500">Virgin Cucumber Gimlet</option>
+                    <option value="Shirley Ginger" data-price="2800">Shirley Ginger</option>
+                    <option value="Chocolate Soufflé" data-price="4000">Tahitian Coffee
+                    </option>
+                    <option value="Winter Shandy" data-price="5000">Winter Shandy</option>
+
+                </select>
+                
+                <button type="submit" class="border mt-2 px-3 mt-4  fs-5">Submit</button>
+                </form>
+
+            </div>
+            <div class="col-xl-6 col-12 container-fluid">
+                <img src="steak.jpg" class="w-100 h-100" alt="">
+            </div>
+        </div>
+    </div>
+
+
+    <script src="online.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

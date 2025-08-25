@@ -1,0 +1,86 @@
+body {
+    background-color: #111424;
+}
+
+.head {
+    background: linear-gradient(180deg, #00000082 0%, #000000 95%),
+        url("steak.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+
+
+}
+
+#nav {
+    font-family: "Roboto Slab", serif;
+
+}
+
+.nav-item :hover {
+    color: #efa765;
+}
+
+.stack {
+    font-family: "Roboto Slab", serif;
+    color: #efa765;
+}
+
+#stackBtn {
+    color: aliceblue;
+    background-color: transparent;
+}
+
+#stackBtn:hover {
+    background-color: aliceblue;
+    color: #efa765;
+}
+
+.welcome {
+    font-family: "Roboto Slab", serif;
+    color: #efa765;
+    ;
+}
+
+.welcomeImg {
+    box-shadow: -49px 39px 0px -27px #efa765;
+}
+
+.store {
+    color: #efa765;
+    font-family: "Roboto Slab", serif;
+}
+
+.ordersteak {
+    color: #efa765;
+    font-family: "Roboto Slab", serif;
+}
+
+.bg{
+    background-image: url(static-bg.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    position: relative;
+    height: 70vh;
+    width: 100%;
+}
+.bg::after{
+    position: absolute;
+    top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+    content: "";
+    background-image: linear-gradient(180deg, #00000082 0%, #000000 95%);
+    inset: 0;
+}
+.feed{
+    background-color: #111424;
+}
+.feedh{
+     font-family: "Roboto Slab", serif;
+    color: #efa765;
+}
